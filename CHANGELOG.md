@@ -9,6 +9,12 @@ and what it means for a grid already in production.
 
 ## [Unreleased]
 
+## [1.133.2] - 2026-11-30
+
+### Fixed
+
+- **The Gantt split view's date header keeps its labels after you scroll the timeline sideways** (BACKLOG-0007186). Once the chart was scrolled, the week or month labels and the day letters disappeared from the header, so the dates were unreadable. They are now drawn for the part of the timeline in view and follow the scroll.
+
 ## [1.133.1] - 2026-11-25
 
 ### Fixed
