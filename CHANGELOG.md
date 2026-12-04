@@ -9,6 +9,12 @@ and what it means for a grid already in production.
 
 ## [Unreleased]
 
+## [1.133.3] - 2026-12-04
+
+### Fixed
+
+- **Shift+click on a row's checkbox selects every row in between** (BACKLOG-0007187). Tick one row's checkbox, then hold Shift and click another's: the rows between them, in the order the grid shows them, take the same state, so unticking and Shift+clicking clears a run of rows. Shift+Space on the checkbox column does the same. It works with `checkboxOnly` on, where it was the only way to select a run of rows, and never reaches rows a filter hides.
+
 ## [1.133.2] - 2026-11-30
 
 ### Fixed
