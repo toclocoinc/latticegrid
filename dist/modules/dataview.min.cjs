@@ -1,5 +1,5 @@
 /*!
- * Lattice Grid 1.133.3, dataview module
+ * Lattice Grid 1.133.4, dataview module
  * Copyright (c) 2026 TOCLOCO Inc. All rights reserved.
  * https://latticegrid.dev
  */

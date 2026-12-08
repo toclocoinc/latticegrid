@@ -1,5 +1,5 @@
 /*!
- * Lattice Grid 1.133.3, pl-PL locale
+ * Lattice Grid 1.133.4, pl-PL locale
  * Copyright (c) 2026 TOCLOCO Inc. All rights reserved.
  * https://latticegrid.dev
  */

@@ -9,6 +9,12 @@ and what it means for a grid already in production.
 
 ## [Unreleased]
 
+## [1.133.4] - 2026-12-08
+
+### Fixed
+
+- **A pill cell with no value shows nothing** (BACKLOG-0007256). A row whose value is empty, null or undefined in a `pill` column, whether `render: 'pill'` or `decoration: 'pill'`, now leaves the cell blank instead of drawing an empty capsule, and the pill appears as soon as the row gets a value.
+
 ## [1.133.3] - 2026-12-04
 
 ### Fixed
