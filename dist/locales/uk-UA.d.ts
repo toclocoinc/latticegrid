@@ -1,5 +1,5 @@
 /*!
- * Lattice Grid 1.133.4, uk-UA locale type declarations
+ * Lattice Grid 1.133.5, uk-UA locale type declarations
  * Copyright (c) 2026 TOCLOCO Inc. All rights reserved.
  * https://latticegrid.dev
  */

@@ -1,5 +1,5 @@
 /*!
- * Lattice Grid 1.133.4, htmx module (shared)
+ * Lattice Grid 1.133.5, htmx module (shared)
  * Copyright (c) 2026 TOCLOCO Inc. All rights reserved.
  * https://latticegrid.dev
  */

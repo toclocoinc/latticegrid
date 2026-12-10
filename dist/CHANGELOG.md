@@ -9,6 +9,12 @@ and what it means for a grid already in production.
 
 ## [Unreleased]
 
+## [1.133.5] - 2026-12-09
+
+### Fixed
+
+- **A select cell editor commits the option you pick from `{ value, label }` options, and its list is never cut off by the grid** (BACKLOG-0007275). Options written as `{ value, label }` with no `lookup.valueKey` now use `value` as the stored id, so picking one by mouse or with the arrow keys and Enter shows its label, stores its value and fires `cell:changed`, where the cell used to stay empty and be refused with "Choose a value". Popup editors (select, date, colour and the other pickers) now open on a layer above the page, so a short grid, or one inside a slideout or dialog, shows the whole list instead of the first few options. That layer stacks at the same `--lattice-popup-z` order the form module's popups use.
+
 ## [1.133.4] - 2026-12-08
 
 ### Fixed
